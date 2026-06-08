@@ -3,7 +3,7 @@ id: "3c7be2d8-a567-4045-8cb7-71cfae94eec5"
 name: "brand-guidelines"
 display_name: "Brand Guidelines"
 description: "Reference document defining brand voice, visual identity, and communication standards"
-version: "1.0.1"
+version: "1.0.2"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
@@ -14,6 +14,8 @@ category: "shared"
 tags:
   - "shared"
   - "source"
+dependencies: []
+
 contents:
   skills: 0
   prompts: 0
