@@ -3,7 +3,7 @@ id: "3c7be2d8-a567-4045-8cb7-71cfae94eec5"
 name: "brand-guidelines"
 display_name: "Brand Guidelines"
 description: "Reference document defining brand voice, visual identity, and communication standards"
-version: "1.0.2"
+version: "1.0.3"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
@@ -25,3 +25,17 @@ contents:
   documents: 0
   assets: 0
   total: 1
+
+security:
+  status: "pass"
+  scanned_at: "2026-07-16T13:32:06.297Z"
+  scanner_version: "3.3.0"
+  syntactic: "pass"
+  structural: "pass"
+  detected:
+    services: []
+    permissions: []
+    data_handling: []
+  undeclared: []
+  warnings: []
+  report_url: "https://hub.skrptiq.ai/skrpts/brand-guidelines/security"
